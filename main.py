@@ -1,7 +1,6 @@
 """One Pack, One Seriously Upgraded Bowl — make.fun entry.
 
-Writes exactly one text to entry.txt under the output directory
-(MAKEFUN_OUTPUT_DIR, default /output).
+Writes exactly one text to /output/entry.txt.
 """
 
 import os
